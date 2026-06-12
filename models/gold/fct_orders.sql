@@ -7,4 +7,4 @@ select
     status,
     amount
 from {{ ref('slv_orders') }}
- 
+   
